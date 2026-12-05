@@ -2,6 +2,9 @@
 
 Edit STACK below, then run:  python assets/stack/build.py
 Icons and brand colours come from Simple Icons (CC0), cached in icons.json.
+After pushing new images, point the README image links at the new commit
+(raw.githubusercontent.com/vikas56655/vikas56655/<commit>/assets/stack/...):
+links to "main" can show a stale cached image for a long time.
 To add an icon, copy its "hex" and "path" from https://simpleicons.org into icons.json.
 """
 import json

@@ -1,4 +1,4 @@
-"""Build the Tech stack pill images (light + dark) for the profile README.
+"""Build the Tech stack pill images and the Website/LinkedIn buttons (light + dark) for the profile README.
 
 Edit STACK below, then run:  python assets/stack/build.py
 Icons and brand colours come from Simple Icons (CC0), cached in icons.json.
@@ -62,8 +62,35 @@ def svg(items, mode):
             f'font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif" font-size="13" font-weight="500">'
             f'<title>{esc(", ".join(i[0] for i in items))}</title>' + "".join(parts) + "</svg>\n")
 
+# Profile link buttons: same pill style, slightly larger. (file name, label, circle colour, white icon markup in a 24x24 box)
+BUTTONS = [
+    ("website", "Website", "1C2B4A",
+     '<g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/>'
+     '<path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5S14.6 18.7 12 21.5M12 2.5C9.4 5.3 8.1 8.5 8.1 12s1.3 6.7 3.9 9.5"/></g>'),
+    ("linkedin", "LinkedIn", "0A66C2",
+     '<path fill="#fff" d="M6.6 9.6h2.6V18H6.6zM7.9 5.4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM11 9.6h2.5v1.2c.4-.7 1.3-1.4 2.7-1.4 '
+     '2.8 0 3.3 1.8 3.3 4.2V18h-2.6v-3.8c0-.9 0-2.1-1.3-2.1s-1.5 1-1.5 2V18H11z"/>'),
+]
+BFONT = ImageFont.truetype("/System/Library/Fonts/HelveticaNeue.ttc", 14, index=1)
+
+def button(label, colour, icon, mode):
+    th = THEMES[mode]; h, c = 36, 28
+    w = round(4 + c + 10 + BFONT.getlength(label) * 1.06 + 16)
+    cx, cy, s = 4 + c / 2, h / 2, 15
+    ring = f' stroke="{th["ring"]}"' if mode == "dark" and lum(colour) < .03 else ""
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" '
+            f'font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif" font-size="14" font-weight="600">'
+            f'<title>{esc(label)}</title>'
+            f'<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="{(h - 1) / 2}" fill="{th["bg"]}" stroke="{th["border"]}"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="{c / 2 - .5}" fill="#{colour}"{ring}/>'
+            f'<g transform="translate({cx - s / 2} {cy - s / 2}) scale({s / 24})">{icon}</g>'
+            f'<text x="{4 + c + 10}" y="{cy + 5}" fill="{th["text"]}">{esc(label)}</text></svg>\n')
+
 if __name__ == "__main__":
     for name, items in STACK:
         for mode in THEMES:
             (HERE / f"{name}-{mode}.svg").write_text(svg(items, mode))
-    print("built", len(STACK) * 2, "images")
+    for name, label, colour, icon in BUTTONS:
+        for mode in THEMES:
+            (HERE / f"{name}-{mode}.svg").write_text(button(label, colour, icon, mode))
+    print("built", (len(STACK) + len(BUTTONS)) * 2, "images")

@@ -1,7 +1,7 @@
 <h1>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/620ed7a918975735b6373f60229b0608981448b0/assets/title/title-dark.svg">
-  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/620ed7a918975735b6373f60229b0608981448b0/assets/title/title-light.svg" alt="Hello world, I'm Vikas. I turn data into decisions." width="780">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/5ed40c3604c13ed987f53b4ce4896a78629da882/assets/title/title-dark.svg">
+  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/5ed40c3604c13ed987f53b4ce4896a78629da882/assets/title/title-light.svg" alt="Hello world, I'm Vikas. I turn data into decisions." width="780">
 </picture>
 </h1>
 

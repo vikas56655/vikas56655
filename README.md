@@ -1,4 +1,9 @@
-# Hello 🌍, I'm Vikas. I turn data into <mark>decisions</mark>.
+<h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/620ed7a918975735b6373f60229b0608981448b0/assets/title/title-dark.svg">
+  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/620ed7a918975735b6373f60229b0608981448b0/assets/title/title-light.svg" alt="Hello world, I'm Vikas. I turn data into decisions." width="780">
+</picture>
+</h1>
 
 MSc Data Science student at **TU Dortmund University** · Düsseldorf, Germany · he/him
 

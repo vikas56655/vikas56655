@@ -20,25 +20,46 @@ I build machine-learning and data systems with a focus on statistical rigour: pr
 ### Tech stack
 
 **Languages**  
-<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python" height="22"> <img src="https://img.shields.io/badge/SQL-000000?style=flat-square" alt="SQL" height="22"> <img src="https://img.shields.io/badge/R-000000?style=flat-square&logo=r&logoColor=white" alt="R" height="22"> <img src="https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" height="22"> <img src="https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=white" alt="C" height="22"> <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" height="22"> <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white" alt="HTML5" height="22"> <img src="https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css&logoColor=white" alt="CSS3" height="22"> <img src="https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=white" alt="PHP" height="22"> <img src="https://img.shields.io/badge/Stan-000000?style=flat-square" alt="Stan" height="22">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/languages-dark.svg">
+  <img src="assets/stack/languages-light.svg" alt="Python, SQL, R, C++, C, JavaScript, HTML5, CSS3, PHP, Stan">
+</picture>
 
 **Data science & ML**  
-<img src="https://img.shields.io/badge/Jupyter-000000?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" height="22"> <img src="https://img.shields.io/badge/pandas-000000?style=flat-square&logo=pandas&logoColor=white" alt="pandas" height="22"> <img src="https://img.shields.io/badge/NumPy-000000?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" height="22"> <img src="https://img.shields.io/badge/scikit--learn-000000?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" height="22"> <img src="https://img.shields.io/badge/XGBoost-000000?style=flat-square" alt="XGBoost" height="22"> <img src="https://img.shields.io/badge/lifelines%20%28survival%20analysis%29-000000?style=flat-square" alt="lifelines (survival analysis)" height="22"> <img src="https://img.shields.io/badge/Apache%20Spark-000000?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" height="22"> <img src="https://img.shields.io/badge/CmdStanPy%20%C2%B7%20ArviZ%20%28Bayesian%29-000000?style=flat-square" alt="CmdStanPy · ArviZ (Bayesian)" height="22">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/data-science-dark.svg">
+  <img src="assets/stack/data-science-light.svg" alt="Jupyter, pandas, NumPy, scikit-learn, XGBoost, lifelines (survival analysis), Apache Spark, CmdStanPy · ArviZ (Bayesian)">
+</picture>
 
 **Deep learning & computer vision**  
-<img src="https://img.shields.io/badge/TensorFlow-000000?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" height="22"> <img src="https://img.shields.io/badge/Keras-000000?style=flat-square&logo=keras&logoColor=white" alt="Keras" height="22"> <img src="https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" height="22"> <img src="https://img.shields.io/badge/OpenCV-000000?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" height="22"> <img src="https://img.shields.io/badge/Ultralytics%20YOLOv8-000000?style=flat-square&logo=ultralytics&logoColor=white" alt="Ultralytics YOLOv8" height="22">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/deep-learning-dark.svg">
+  <img src="assets/stack/deep-learning-light.svg" alt="TensorFlow, Keras, PyTorch, OpenCV, Ultralytics YOLOv8">
+</picture>
 
 **Agentic AI & LLMs**  
-<img src="https://img.shields.io/badge/LangChain-000000?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" height="22"> <img src="https://img.shields.io/badge/LangGraph-000000?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" height="22"> <img src="https://img.shields.io/badge/Gradio-000000?style=flat-square&logo=gradio&logoColor=white" alt="Gradio" height="22"> <img src="https://img.shields.io/badge/Hugging%20Face-000000?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" height="22">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/agentic-ai-dark.svg">
+  <img src="assets/stack/agentic-ai-light.svg" alt="LangChain, LangGraph, Gradio, Hugging Face">
+</picture>
 
 **Dashboards, BI & data viz**  
-<img src="https://img.shields.io/badge/Power%20BI-000000?style=flat-square" alt="Power BI" height="22"> <img src="https://img.shields.io/badge/Tableau-000000?style=flat-square" alt="Tableau" height="22"> <img src="https://img.shields.io/badge/Streamlit-000000?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" height="22"> <img src="https://img.shields.io/badge/Plotly-000000?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" height="22"> <img src="https://img.shields.io/badge/Matplotlib-000000?style=flat-square" alt="Matplotlib" height="22"> <img src="https://img.shields.io/badge/Seaborn-000000?style=flat-square" alt="Seaborn" height="22">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dashboards-dark.svg">
+  <img src="assets/stack/dashboards-light.svg" alt="Power BI, Tableau, Streamlit, Plotly, Matplotlib, Seaborn">
+</picture>
 
 **Data engineering & cloud**  
-<img src="https://img.shields.io/badge/SQL%20Server-000000?style=flat-square" alt="SQL Server" height="22"> <img src="https://img.shields.io/badge/BigQuery-000000?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery" height="22"> <img src="https://img.shields.io/badge/DuckDB-000000?style=flat-square&logo=duckdb&logoColor=white" alt="DuckDB" height="22">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/data-engineering-dark.svg">
+  <img src="assets/stack/data-engineering-light.svg" alt="SQL Server, BigQuery, DuckDB">
+</picture>
 
 **Web & DevOps**  
-<img src="https://img.shields.io/badge/Bootstrap-000000?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" height="22"> <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white" alt="Vite" height="22"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" height="22"> <img src="https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" height="22"> <img src="https://img.shields.io/badge/GitHub%20Actions-000000?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" height="22"> <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" alt="Docker" height="22">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/web-devops-dark.svg">
+  <img src="assets/stack/web-devops-light.svg" alt="Bootstrap, Vite, Next.js, FastAPI, GitHub Actions, Docker">
+</picture>
 
 ### Languages
 

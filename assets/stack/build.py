@@ -90,6 +90,27 @@ def button(label, colour, icon, mode):
             f'<g transform="translate({cx - s / 2} {cy - s / 2}) scale({s / 24})">{icon}</g>'
             f'<text x="{4 + c + 10}" y="{cy + 5}" fill="{th["text"]}">{esc(label)}</text></svg>\n')
 
+# Spoken languages: code circle, name and a 6-step level meter (CEFR A1..C2; native = full).
+SPOKEN = [("EN", "English", 6), ("DE", "German", 3), ("HI", "Hindi", 6), ("BN", "Bengali", 6)]
+SPOKEN_ALT = "English (C2, fluent), German (B1, intermediate), Hindi (native), Bengali (native)"
+
+def spoken(mode):
+    th = THEMES[mode]; off = "#d0d7de" if mode == "light" else "#3d444d"; x = 0; parts = []
+    ring = f' stroke="{th["ring"]}"' if mode == "dark" else ""
+    for code, name, level in SPOKEN:
+        nw = FONT.getlength(name) * 1.06; w = round(4 + CIRC + 8 + nw + 10 + 6 * 7 + 12)
+        p = [f'<rect x="{x + .5}" y=".5" width="{w - 1}" height="{H - 1}" rx="{(H - 1) / 2}" fill="{th["bg"]}" stroke="{th["border"]}"/>',
+             f'<circle cx="{x + 4 + CIRC / 2}" cy="{H / 2}" r="{CIRC / 2 - .5}" fill="#1C2B4A"{ring}/>',
+             f'<text x="{x + 4 + CIRC / 2}" y="{H / 2 + 3.5}" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="700">{code}</text>',
+             f'<text x="{x + 4 + CIRC + 8}" y="{H / 2 + 4.5}" fill="{th["text"]}">{esc(name)}</text>']
+        dx = x + 4 + CIRC + 8 + nw + 10
+        p += [f'<rect x="{dx + i * 7:.1f}" y="{H / 2 - 4}" width="5" height="8" rx="1.5" fill="{"#ffe066" if i < level else off}"/>' for i in range(6)]
+        parts.append("".join(p)); x += w + GAP
+    w = x - GAP
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{H}" viewBox="0 0 {w} {H}" role="img" '
+            f'font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif" font-size="13" font-weight="500">'
+            f'<title>{esc(SPOKEN_ALT)}</title>' + "".join(parts) + "</svg>\n")
+
 if __name__ == "__main__":
     for name, items in STACK:
         for mode in THEMES:
@@ -97,4 +118,6 @@ if __name__ == "__main__":
     for name, label, colour, icon in BUTTONS:
         for mode in THEMES:
             (HERE / f"{name}-{mode}.svg").write_text(button(label, colour, icon, mode))
+    for mode in THEMES:
+        (HERE / f"spoken-languages-{mode}.svg").write_text(spoken(mode))
     print("built", (len(STACK) + len(BUTTONS)) * 2, "images")

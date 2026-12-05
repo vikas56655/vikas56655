@@ -39,7 +39,7 @@ def build(mode, layout="two"):
     yellow = "#ffe066"
     W = 780
     if layout == "two":
-        lines = [[("Hello ", None), ("GLOBE", None), (", I’m Vikas.", None)],
+        lines = [[("Hello ", None), ("GLOBE", None), (", I’m ", None), ("Vikas", "mark"), (".", None)],
                  [("I turn data into ", None), ("decisions", "mark"), (".", None)]]
     else:
         lines = [[("Hello ", None), ("GLOBE", None), (", I’m Vikas. I turn data into ", None), ("decisions", "mark"), (".", None)]]

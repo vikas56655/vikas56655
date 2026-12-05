@@ -1,4 +1,4 @@
-# Hey, I'm Vikas. I turn data into decisions.
+# Hello 🌍, I'm Vikas. I turn data into <mark>decisions</mark>.
 
 MSc Data Science student at **TU Dortmund University** · Düsseldorf, Germany · he/him
 

@@ -74,6 +74,7 @@ English (C2) · German (B1) · Hindi and Bengali (native)
 
 ---
 
+<p>
 <a href="https://vikas56655.github.io"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/website-dark.svg">
   <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/website-light.svg" alt="Website" height="36">
@@ -82,3 +83,4 @@ English (C2) · German (B1) · Hindi and Bengali (native)
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/linkedin-dark.svg">
   <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/linkedin-light.svg" alt="LinkedIn" height="36">
 </picture></a>
+</p>

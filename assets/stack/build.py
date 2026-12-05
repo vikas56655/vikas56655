@@ -69,7 +69,8 @@ BUTTONS = [
      '<path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5S14.6 18.7 12 21.5M12 2.5C9.4 5.3 8.1 8.5 8.1 12s1.3 6.7 3.9 9.5"/></g>'),
     ("linkedin", "LinkedIn", "0A66C2",
      '<path fill="#fff" d="M6.6 9.6h2.6V18H6.6zM7.9 5.4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM11 9.6h2.5v1.2c.4-.7 1.3-1.4 2.7-1.4 '
-     '2.8 0 3.3 1.8 3.3 4.2V18h-2.6v-3.8c0-.9 0-2.1-1.3-2.1s-1.5 1-1.5 2V18H11z"/>'),
+     '2.8 0 3.3 1.8 3.3 4.2V18h-2.6v-3.8c0-.9 0-2.1-1.3-2.1s-1.5 1-1.5 2V18H11z"/>'),    ("huggingface", "Hugging Face", ICONS["huggingface"]["hex"],
+     f'<path fill="#000" d="{ICONS["huggingface"]["path"]}"/>'),
 ]
 BFONT = ImageFont.truetype("/System/Library/Fonts/HelveticaNeue.ttc", 14, index=1)
 

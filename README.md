@@ -82,5 +82,9 @@ English (C2) · German (B1) · Hindi and Bengali (native)
 <a href="https://www.linkedin.com/in/vikas-singh-it/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/linkedin-dark.svg">
   <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/linkedin-light.svg" alt="LinkedIn" height="36">
+</picture></a>&nbsp;
+<a href="https://huggingface.co/vikas56655"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/huggingface-dark.svg">
+  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/huggingface-light.svg" alt="Hugging Face" height="36">
 </picture></a>
 </p>

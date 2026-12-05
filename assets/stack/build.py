@@ -13,8 +13,8 @@ ICONS = json.loads((HERE / "icons.json").read_text())
 
 # (file name, [(label, simple-icons slug, or None plus a dot colour)])
 STACK = [
-    ("languages", [("Python", "python"), ("SQL", None, "336791"), ("R", "r"), ("C++", "cplusplus"), ("C", "c"),
-                   ("JavaScript", "javascript"), ("HTML5", "html5"), ("CSS3", "css"), ("PHP", "php"), ("Stan", None, "B2001D")]),
+    ("languages", [("Python", "python"), ("SQL", None, "336791"), ("R", "r"), ("Java", None, "ED8B00"), ("C++", "cplusplus"),
+                   ("Stan", None, "B2001D")]),
     ("data-science", [("Jupyter", "jupyter"), ("pandas", "pandas"), ("NumPy", "numpy"), ("scikit-learn", "scikitlearn"),
                       ("XGBoost", None, "189FDD"), ("lifelines (survival analysis)", None, "5B8DEF"), ("Apache Spark", "apachespark"),
                       ("CmdStanPy · ArviZ (Bayesian)", None, "B2001D")]),

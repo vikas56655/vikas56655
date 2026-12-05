@@ -23,7 +23,7 @@ I build machine-learning and data systems with a focus on statistical rigour: pr
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/languages-dark.svg">
-  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/languages-light.svg" alt="Python, SQL, R, C++, C, JavaScript, HTML5, CSS3, PHP, Stan">
+  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/languages-light.svg" alt="Python, SQL, R, Java, C++, Stan">
 </picture>
 
 **Data science & ML**

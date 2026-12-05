@@ -73,9 +73,12 @@ I build machine-learning systems that hold up in the real world, from messy data
   <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/d4e20b88a396b967f170f224ec2de0e11566fd18/assets/stack/web-devops-light.svg" alt="Bootstrap, Vite, Next.js, FastAPI, GitHub Actions, Docker">
 </picture>
 
-### Languages
+### Spoken languages
 
-English (C2) · German (B1) · Hindi and Bengali (native)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/cbbccae5d5d1b9ad495792827981a9f36ff08f12/assets/stack/spoken-languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/cbbccae5d5d1b9ad495792827981a9f36ff08f12/assets/stack/spoken-languages-light.svg" alt="English (C2, fluent), German (B1, intermediate), Hindi (native), Bengali (native)">
+</picture>
 
 ---
 

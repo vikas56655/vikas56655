@@ -19,43 +19,50 @@ I build machine-learning and data systems with a focus on statistical rigour: pr
 
 ### Tech stack
 
-**Languages**  
+**Languages**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/languages-dark.svg">
   <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/languages-light.svg" alt="Python, SQL, R, C++, C, JavaScript, HTML5, CSS3, PHP, Stan">
 </picture>
 
-**Data science & ML**  
+**Data science & ML**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/data-science-dark.svg">
   <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/data-science-light.svg" alt="Jupyter, pandas, NumPy, scikit-learn, XGBoost, lifelines (survival analysis), Apache Spark, CmdStanPy · ArviZ (Bayesian)">
 </picture>
 
-**Deep learning & computer vision**  
+**Deep learning & computer vision**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/deep-learning-dark.svg">
   <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/deep-learning-light.svg" alt="TensorFlow, Keras, PyTorch, OpenCV, Ultralytics YOLOv8">
 </picture>
 
-**Agentic AI & LLMs**  
+**Agentic AI & LLMs**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/agentic-ai-dark.svg">
   <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/agentic-ai-light.svg" alt="LangChain, LangGraph, Gradio, Hugging Face">
 </picture>
 
-**Dashboards, BI & data viz**  
+**Dashboards, BI & data viz**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/dashboards-dark.svg">
   <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/dashboards-light.svg" alt="Power BI, Tableau, Streamlit, Plotly, Matplotlib, Seaborn">
 </picture>
 
-**Data engineering & cloud**  
+**Data engineering & cloud**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/data-engineering-dark.svg">
   <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/data-engineering-light.svg" alt="SQL Server, BigQuery, DuckDB">
 </picture>
 
-**Web & DevOps**  
+**Web & DevOps**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/web-devops-dark.svg">
   <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/main/assets/stack/web-devops-light.svg" alt="Bootstrap, Vite, Next.js, FastAPI, GitHub Actions, Docker">

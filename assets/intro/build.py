@@ -1,10 +1,10 @@
-"""Builds the profile intro line (intro-light.svg / intro-dark.svg): three coloured pills
+"""Builds the profile intro line (intro-light.svg / intro-dark.svg): three coloured soft-cornered buttons
 each with a flat icon (neural network, graduation cap, map pin). Edit ITEMS or PAL, then run: python assets/intro/build.py
 After pushing, point the README links at the new commit SHA (raw URLs are cached)."""
 from pathlib import Path
 from PIL import ImageFont
 FB=ImageFont.truetype("/System/Library/Fonts/HelveticaNeue.ttc",14,index=1)
-H=34; GAP=8; PAD=14
+H=34; GAP=8; PAD=14; RX=7  # corner radius: 7 = soft rectangle, 16.5 = pill
 K='stroke="#000" stroke-width="1.5" stroke-linejoin="round"'
 ICONS={
  "loc":'<path d="M12 22.6 5.1 9.8a7.9 7.9 0 1 1 13.8 0Z" fill="#D24656" stroke="#000" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="8.3" r="3.3" fill="#fff" stroke="#000" stroke-width="1.5"/>',
@@ -34,7 +34,7 @@ def svg(mode, role_icon='role_net'):
         tw=FB.getlength(label)*1.06
         icon=24
         w=round(PAD+icon+tw+PAD)
-        parts.append(f'<rect x="{x+.5}" y=".5" width="{w-1}" height="{H-1}" rx="{(H-1)/2}" fill="{bg}" stroke="{bd}"/>')
+        parts.append(f'<rect x="{x+.5}" y=".5" width="{w-1}" height="{H-1}" rx="{RX}" fill="{bg}" stroke="{bd}"/>')
         ic=ICONS[role_icon if key=="role" else key]
         parts.append(f'<g transform="translate({x+PAD-4} {H/2-11.4}) scale(.95)">{ic}</g>')
         parts.append(f'<text x="{x+PAD+icon}" y="{H/2+5}" fill="{tc}" font-weight="{700 if bold else 600}">{esc(label)}</text>')

@@ -6,8 +6,8 @@
 </h1>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/1409cab289ec78a27f327f2b02da890e259f8fa3/assets/intro/intro-dark.svg">
-  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/1409cab289ec78a27f327f2b02da890e259f8fa3/assets/intro/intro-light.svg" alt="Data Scientist &amp; ML Engineer · MSc Data Science at TU Dortmund University · Düsseldorf, Germany">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/64962628f6ee49d17ae58b7a43212287bcf188f9/assets/intro/intro-dark.svg">
+  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/64962628f6ee49d17ae58b7a43212287bcf188f9/assets/intro/intro-light.svg" alt="Data Scientist &amp; ML Engineer · MSc Data Science at TU Dortmund University · Düsseldorf, Germany">
 </picture>
 
 I build machine-learning systems that hold up in the real world, from messy data to deployed apps. My toolkit covers predictive modelling, NLP, time-series forecasting and Bayesian statistics, in Python and SQL. I care about honest evaluation: leak-free validation, calibrated probabilities and uncertainty you can trust.

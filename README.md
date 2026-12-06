@@ -12,7 +12,10 @@
 
 I build machine-learning systems that hold up in the real world, from messy data to deployed apps. My toolkit covers predictive modelling, NLP, time-series forecasting and Bayesian statistics, in Python and SQL. I care about honest evaluation: leak-free validation, calibrated probabilities and uncertainty you can trust.
 
-### Featured work
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/e5c73c01835ad482cbb6a86485ebfd830084dc48/assets/headings/featured-work-dark.svg">
+  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/e5c73c01835ad482cbb6a86485ebfd830084dc48/assets/headings/featured-work-light.svg" alt="Featured work">
+</picture></h3>
 
 - **[SRV ToneLab](https://github.com/vikas56655/srv-tonelab)** — audio analysis lab with pitch tracking, spectrograms and technique detection · Next.js, FastAPI · [live](https://srv-tonelab.vercel.app)
 - **[DS Research Agent](https://github.com/vikas56655/DS-Research-Agent)** — EDA workspace with baseline models and optional LLM commentary · Python
@@ -20,12 +23,18 @@ I build machine-learning systems that hold up in the real world, from messy data
 - **[RailIntel Germany](https://github.com/vikas56655/railintel-germany)** — rail punctuality analytics, in progress · DuckDB, SQL, Power BI
 - **[Dortmund Air Intelligence](https://github.com/vikas56655/dortmund-smart-city-predictor)** — air-quality dashboard and PM2.5 forecasting · [live](https://vikas56655.github.io/smart-city/)
 
-### Publications
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/e5c73c01835ad482cbb6a86485ebfd830084dc48/assets/headings/publications-dark.svg">
+  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/e5c73c01835ad482cbb6a86485ebfd830084dc48/assets/headings/publications-light.svg" alt="Publications">
+</picture></h3>
 
 - *Hotel Booking Cancellation Prediction Using Applied Bayesian Models* — IEEE DASA 2024 · [DOI](https://doi.org/10.1109/DASA63652.2024.10836282)
 - *Statistical and Machine Learning Analysis of Maternal Smoking's Impact on Neonatal Birth Weight* — IEEE DASA 2024 · [DOI](https://doi.org/10.1109/DASA63652.2024.10836537)
 
-### Tech stack
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/e5c73c01835ad482cbb6a86485ebfd830084dc48/assets/headings/tech-stack-dark.svg">
+  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/e5c73c01835ad482cbb6a86485ebfd830084dc48/assets/headings/tech-stack-light.svg" alt="Tech stack">
+</picture></h3>
 
 **Languages**
 
@@ -76,7 +85,10 @@ I build machine-learning systems that hold up in the real world, from messy data
   <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/d4e20b88a396b967f170f224ec2de0e11566fd18/assets/stack/web-devops-light.svg" alt="Bootstrap, Vite, Next.js, FastAPI, GitHub Actions, Docker">
 </picture>
 
-### Spoken languages
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/e5c73c01835ad482cbb6a86485ebfd830084dc48/assets/headings/languages-i-speak-dark.svg">
+  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/e5c73c01835ad482cbb6a86485ebfd830084dc48/assets/headings/languages-i-speak-light.svg" alt="Languages I speak">
+</picture></h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/cbbccae5d5d1b9ad495792827981a9f36ff08f12/assets/stack/spoken-languages-dark.svg">

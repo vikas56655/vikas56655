@@ -5,7 +5,10 @@
 </picture>
 </h1>
 
-<mark><b>Data Scientist &amp; ML Engineer</b></mark> · MSc Data Science at **TU Dortmund University** · 📍 Düsseldorf, Germany
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikas56655/vikas56655/8cc0287dc5e110c3107c00ade83f058dbdcfbfc4/assets/intro/intro-dark.svg">
+  <img src="https://raw.githubusercontent.com/vikas56655/vikas56655/8cc0287dc5e110c3107c00ade83f058dbdcfbfc4/assets/intro/intro-light.svg" alt="Data Scientist &amp; ML Engineer · MSc Data Science at TU Dortmund University · Düsseldorf, Germany">
+</picture>
 
 I build machine-learning systems that hold up in the real world, from messy data to deployed apps. My toolkit covers predictive modelling, NLP, time-series forecasting and Bayesian statistics, in Python and SQL. I care about honest evaluation: leak-free validation, calibrated probabilities and uncertainty you can trust.
 

@@ -5,7 +5,7 @@
 </picture>
 </h1>
 
-<mark><b>Data Scientist &amp; ML Engineer</b></mark> in the making · MSc Data Science at **TU Dortmund University** · 📍 Düsseldorf, Germany
+<mark><b>Data Scientist &amp; ML Engineer</b></mark> · MSc Data Science at **TU Dortmund University** · 📍 Düsseldorf, Germany
 
 I build machine-learning systems that hold up in the real world, from messy data to deployed apps. My toolkit covers predictive modelling, NLP, time-series forecasting and Bayesian statistics, in Python and SQL. I care about honest evaluation: leak-free validation, calibrated probabilities and uncertainty you can trust.
 
